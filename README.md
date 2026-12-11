@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,45:312E81,100:0891B2&height=230&section=header&text=SANCHALI%20TORPE&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=AI%2FML%20%C2%B7%20Software%20Development%20%C2%B7%20Open%20Source&descSize=17&descColor=E2E8F0&descAlignY=62&animation=fadeIn" width="100%" alt="Sanchali Torpe"/>
