@@ -15,6 +15,9 @@
 <a href="mailto:sanchalitorpe@gmail.com">
 <img src="https://img.shields.io/badge/Email-Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=sanchalitorpe13&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
