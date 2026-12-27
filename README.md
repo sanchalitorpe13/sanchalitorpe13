@@ -12,11 +12,11 @@
 <a href="https://www.linkedin.com/in/sanchali-torpe-1b749b372/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+<a href="https://www.instagram.com/sanchaliii.13">
+<img src="https://img.shields.io/badge/Instagram-Connect-7C3AED?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
 <a href="mailto:sanchalitorpe@gmail.com">
 <img src="https://img.shields.io/badge/Email-Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/sanchaliii.13">
-<img src="https://img.shields.io/badge/Instagram-Get%20in%20touch-2563EB?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 <br/>
 
