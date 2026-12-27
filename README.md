@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/Email-Get%20in%20touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/sanchaliii.13">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLMeCMRrwdD3io9ne_xIIyQ0qwVfyv3NrD8pMhnlamg&s">
+<img src="https://img.shields.io/badge/Instagram-Get%20in%20touch-2563EB?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 <br/>
 
