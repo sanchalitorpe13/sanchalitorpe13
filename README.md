@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,45:312E81,100:0891B2&height=230&section=header&text=SANCHALI%20TORPE&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=AI%2FML%20%C2%B7%20Software%20Development%20%C2%B7%20Open%20Source&descSize=17&descColor=E2E8F0&descAlignY=62&animation=fadeIn" width="100%" alt="Sanchali Torpe"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+practical+AI%2FML+applications;Exploring+LLMs%2C+RAG+%26+AI+Agents;Learning+by+building+and+contributing;Open+Source+%C2%B7+Python+%C2%B7+Problem+Solving" alt="Animated introduction"/>
